@@ -1,6 +1,8 @@
 # DeepSeek-V4.1-Flash on 2× DGX Spark (GB10) with an x86 RTX 3090 offload host: progress report, October 2026
 
-> **Historical report (October 2026).** The current state of this build, its production source and its measurements are in [DGX sPLIce](https://github.com/ProprietaryLegal/DGX-sPLIce-DeepSeek-V4.1-Flash-2xDGX-Spark-2xRTX3090-drafter-x86-offload).
+> **Retired.** This is a part of a build that is no longer run, kept as a record of the method; for two DGX Sparks use [DGX 2X AmPLIfy](https://github.com/ProprietaryLegal/DGX-2X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2).
+
+> **Historical report (October 2026).** The last state of this build, its source and its measurements are in [DGX sPLIce](https://github.com/ProprietaryLegal/DGX-sPLIce-DeepSeek-V4.1-Flash-2xDGX-Spark-2xRTX3090-drafter-x86-offload).
 
 <!-- pli:update:2026-10-27:start -->
 
